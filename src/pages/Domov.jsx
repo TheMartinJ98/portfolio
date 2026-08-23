@@ -6,19 +6,22 @@ function Domov() {
 
   const experiences = [
     {
+      slug: 'nebankovka',
       tag: '01 / Nebankovka / Ana.',
       title: 'Analýza nových produktov',
       text: 'Analýza a návrh nových produktov pre nebankovú spoločnosť v úzkej spolupráci s vývojovým tímom. Navrhoval som workflow a procesné toky systému priamo s klientom.',
     },
     {
-      tag: '02 / Sociálna sieť / Ana. + QA',
-      title: 'Návrh systému a QA na projekte',
-      text: 'Návrh sociálnej siete umožňujúcej nahrávanie článkov a videí, s možnosťou zakúpenia členstva a vstupeniek na podujatia priamo na platforme. Na projekte som pôsobil aj v role QA.',
-    },
-    {
-      tag: '03 / IS pre športové centrá / Ana. + QA',
+      slug: 'sportove-centra',
+      tag: '02 / IS pre športové centrá / Ana. + QA',
       title: 'Informačný systém pre športové centrum',
       text: 'Spolupráca s klientom na aktualizácii a vylepšení existujúceho systému vrátane integrácie so službami tretích strán.',
+    },
+    {
+      slug: 'socialna-siet',
+      tag: '03 / Sociálna sieť / Ana. + QA',
+      title: 'Návrh systému a QA na projekte',
+      text: 'Návrh sociálnej siete umožňujúcej nahrávanie článkov a videí, s možnosťou zakúpenia členstva a vstupeniek na podujatia priamo na platforme. Na projekte som pôsobil aj v role QA.',
     },
   ]
 
@@ -63,11 +66,11 @@ function Domov() {
           </div>
           <div className="content experience-grid">
             {experiences.map(experience => (
-                <div className="experience-card" key={experience.tag}>
+                <Link className="experience-card" to={`/projekty#${experience.slug}`} key={experience.slug}>
                   <p className="eyebrow">{experience.tag}</p>
                   <h3>{experience.title}</h3>
                   <p>{experience.text}</p>
-                </div>
+                </Link>
             ))}
           </div>
         </section>

@@ -13,4 +13,6 @@
 .skill-fill {
     height: 2px;
     background: var(--color-accent);
+    width: 0;
+    transition: width 1s ease;
 }

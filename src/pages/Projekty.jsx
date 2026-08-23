@@ -1,9 +1,19 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import CaseStudyCard from "../components/CaseStudyCard.jsx";
 
 function Projekty() {
+  const location = useLocation()
+
+  useEffect(() => {
+    if (!location.hash) return
+    const target = document.querySelector(location.hash)
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }, [location])
 
   const caseStudies = [
     {
+      slug: 'nebankovka',
       tag: '01 / Nebankovka',
       title: 'Funkčný analytik',
       context: 'Tento projekt sa zameriaval na poskytovanie pôžičok klientom nebankovej spoločnosti. Súčasťou projektu bolo navrhnúť a implementovať viacero nových produktov do existujúceho riešenia.',
@@ -18,6 +28,7 @@ function Projekty() {
       tags: ['Aktivity diagram', 'Use case scenáre', 'User stories', 'Sekvenčný diagram', 'ER Diagram', 'Jira', 'Confluence', 'Balsamiq', 'AI', 'Draw.io', 'Wireframes', 'Figma'],
     },
     {
+      slug: 'sportove-centra',
       tag: '02 / IS pre športové centrá',
       title: 'Funkčný analytik + QA',
       context: 'Tento projekt sa zameriaval na informačný systém pre správu športových centier. Systém slúžil na rezervácie športovísk a kurzov, správu členstiev a rozvrhov, sledovanie progresu športovca, plánovanie tréningov a priebeh testov, pričom bolo potrebné ho napojiť aj na služby tretích strán.',
@@ -28,6 +39,7 @@ function Projekty() {
       tags: ['API integrácia', 'Prototypovanie', 'Testovanie', 'Akceptačné kritériá', 'Jira', 'Confluence', 'Balsamiq', 'AI'],
     },
     {
+      slug: 'socialna-siet',
       tag: '03 / Sociálna sieť',
       title: 'QA + Funkčný analytik',
       context: 'Tento projekt sa zaoberal sociálnou sieťou pre fanúšikov športu. Na stránkach sa zobrazovali články a videá z udalostí a pozvánky na nové udalosti. V rámci systému bolo možné zakúpiť si členstvá a užívateľom boli pridelené rôzne výhody.',
@@ -52,7 +64,7 @@ function Projekty() {
         <section>
           <div className="content">
             {caseStudies.map((studie) => (
-                <CaseStudyCard key={studie.tag} tags={studie.tags} title={studie.title} tag={studie.tag} role={studie.role} context={studie.context} result={studie.result}></CaseStudyCard>
+                <CaseStudyCard key={studie.slug} slug={studie.slug} tags={studie.tags} title={studie.title} tag={studie.tag} role={studie.role} context={studie.context} result={studie.result}></CaseStudyCard>
             ))}
           </div>
         </section>
