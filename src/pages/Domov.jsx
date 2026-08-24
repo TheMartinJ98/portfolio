@@ -89,6 +89,7 @@ const content = {
 function Domov() {
   const { lang } = useLanguage()
   const t = content[lang]
+  const cvFile = lang === 'en' ? 'cv-martin-jevin-en.pdf' : 'cv-martin-jevin.pdf'
 
   return (
       <>
@@ -97,7 +98,7 @@ function Domov() {
             <p className="eyebrow">{t.eyebrow}</p>
             <h1>{t.heroTitle}</h1>
             <div className="hero-actions">
-              <a className="btn btn-primary" href={`${import.meta.env.BASE_URL}cv-martin-jevin.pdf`} download> {t.downloadCv} </a>
+              <a className="btn btn-primary" href={`${import.meta.env.BASE_URL}${cvFile}`} download> {t.downloadCv} </a>
               <Link className="btn btn-secondary" to="/projekty">{t.viewProjects}</Link>
             </div>
           </div>

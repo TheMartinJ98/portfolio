@@ -72,6 +72,7 @@ const content = {
 function OMne() {
   const { lang } = useLanguage()
   const t = content[lang]
+  const cvFile = lang === 'en' ? 'cv-martin-jevin-en.pdf' : 'cv-martin-jevin.pdf'
 
   return (
     <>
@@ -111,7 +112,7 @@ function OMne() {
               <span className="eyebrow">{t.factAvailLabel}</span>
               <span>{t.factAvailValue}</span>
             </div>
-            <a className="btn btn-primary" href={`${import.meta.env.BASE_URL}cv-martin-jevin.pdf`} download>{t.downloadCv}</a>
+            <a className="btn btn-primary" href={`${import.meta.env.BASE_URL}${cvFile}`} download>{t.downloadCv}</a>
           </div>
         </div>
       </section>
