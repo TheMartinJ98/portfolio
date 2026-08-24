@@ -8,7 +8,7 @@ function Header() {
 
   return (
     <header className="header">
-      <div className="logo">Ing. Martin Jevin</div>
+      <Link to="/" className="logo">Ing. Martin Jevin</Link>
       <nav className="nav">
           {routes.map((route) => (
               <Link key={route.path} to={route.path}>{route.label[lang]}</Link>
