@@ -2,11 +2,12 @@ import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
 import {BrowserRouter, Routes, Route} from "react-router-dom"
 import { routes } from './Routes.jsx'
+import { LanguageProvider } from './LanguageContext.jsx'
 
 
 function App() {
   return (
-    <>
+    <LanguageProvider>
         <BrowserRouter basename="/portfolio">
             <Header />
             <main>
@@ -18,7 +19,7 @@ function App() {
             </main>
             <Footer />
         </BrowserRouter>
-    </>
+    </LanguageProvider>
   )
 }
 

@@ -4,8 +4,8 @@ import Skills from './pages/Skills.jsx'
 import Projekty from './pages/Projekty.jsx'
 
 export const routes = [
-    { label: 'Domov', path: '/', element: Domov },
-    { label: 'O mne', path: '/o-mne', element: OMne },
-    { label: 'Skills', path: '/skills', element: Skills },
-    { label: 'Projekty', path: '/projekty', element: Projekty },
+    { label: { sk: 'Domov', en: 'Home' }, path: '/', element: Domov },
+    { label: { sk: 'O mne', en: 'About' }, path: '/o-mne', element: OMne },
+    { label: { sk: 'Skills', en: 'Skills' }, path: '/skills', element: Skills },
+    { label: { sk: 'Projekty', en: 'Projects' }, path: '/projekty', element: Projekty },
 ]
