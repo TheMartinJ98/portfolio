@@ -24,6 +24,7 @@ const content = {
         name: 'Modelovanie',
         skills: [
           { name: 'UML', level: 'Pokročilý', percent: 78 },
+          { name: 'PlantUML', level: 'Pokročilý', percent: 80 },
           { name: 'ERD', level: 'Mierne pokročilý', percent: 70 },
           { name: 'BPMN', level: 'Mierne pokročilý', percent: 62 },
           { name: 'Balsamiq', level: 'Mierne pokročilý', percent: 68 },
@@ -70,6 +71,7 @@ const content = {
         name: 'Modeling',
         skills: [
           { name: 'UML', level: 'Advanced', percent: 78 },
+          { name: 'PlantUML', level: 'Advanced', percent: 80 },
           { name: 'ERD', level: 'Upper Intermediate', percent: 70 },
           { name: 'BPMN', level: 'Upper Intermediate', percent: 62 },
           { name: 'Balsamiq', level: 'Upper Intermediate', percent: 68 },
