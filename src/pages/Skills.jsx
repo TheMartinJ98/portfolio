@@ -35,6 +35,8 @@ const content = {
         skills: [
           { name: 'Práca s AI', level: 'Pokročilý', percent: 78 },
           { name: 'SQL', level: 'Mierne pokročilý', percent: 65 },
+          { name: 'Xray', level: 'Stredný', percent: 50 },
+          { name: 'Cypress', level: 'Začiatočník', percent: 25 },
           { name: 'Power BI', level: 'Začiatočník', percent: 30 },
           { name: 'HTML5', level: 'Stredný', percent: 48 },
           { name: 'CSS', level: 'Stredný', percent: 48 },
@@ -82,6 +84,8 @@ const content = {
         skills: [
           { name: 'Working with AI', level: 'Advanced', percent: 78 },
           { name: 'SQL', level: 'Upper Intermediate', percent: 65 },
+          { name: 'Xray', level: 'Intermediate', percent: 50 },
+          { name: 'Cypress', level: 'Beginner', percent: 25 },
           { name: 'Power BI', level: 'Beginner', percent: 30 },
           { name: 'HTML5', level: 'Intermediate', percent: 48 },
           { name: 'CSS', level: 'Intermediate', percent: 48 },
