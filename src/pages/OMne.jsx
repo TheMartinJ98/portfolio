@@ -32,7 +32,7 @@ const content = {
     ],
     education: [
       { date: '2021 - 2024', place: 'Mendelova univerzita Brno', title: 'Otvorená informatika / Inžiniersky titul', text: 'V rámci tohto oboru som sa venoval datovej analýze a strojovému učeniu.' },
-      { date: '2018 - 2021', place: 'Mendelova univerzita Brno', title: 'Otvorená informatika / Bakalársky titul', text: 'V rámci tohto oboru som sa špecializoval na vývoj webových aplikácií.' },
+      { date: '2018 - 2021', place: 'Mendelova univerzita Brno', title: 'Ekonomická informatika / Bakalársky titul', text: 'V rámci tohto oboru som sa špecializoval na vývoj webových aplikácií.' },
       { date: '2014 - 2018', place: 'Gymnázium Jána Adama Raymana', title: 'Stredoškolské vzdelanie', text: 'Všeobecné stredoškolské vzdelanie s dôrazom na matematiku a prírodné vedy.' },
     ],
   },
@@ -65,7 +65,7 @@ const content = {
     ],
     education: [
       { date: '2021 - 2024', place: 'Mendel University in Brno', title: 'Open Informatics / Master\'s degree', text: 'Within this field I focused on data analysis and machine learning.' },
-      { date: '2018 - 2021', place: 'Mendel University in Brno', title: 'Open Informatics / Bachelor\'s degree', text: 'Within this field I specialized in web application development.' },
+      { date: '2018 - 2021', place: 'Mendel University in Brno', title: 'Economic Informatics / Bachelor\'s degree', text: 'Within this field I specialized in web application development.' },
       { date: '2014 - 2018', place: 'Gymnázium Jána Adama Raymana', title: 'Secondary education', text: 'General secondary education with an emphasis on mathematics and natural sciences.' },
     ],
   },
