@@ -34,6 +34,7 @@ const content = {
         name: 'Technické',
         skills: [
           { name: 'Práca s AI', level: 'Pokročilý', percent: 78 },
+          { name: 'Dátový sklad (DWH)', level: 'Mierne pokročilý', percent: 65 },
           { name: 'SQL', level: 'Mierne pokročilý', percent: 65 },
           { name: 'Xray', level: 'Stredný', percent: 50 },
           { name: 'Cypress', level: 'Začiatočník', percent: 25 },
@@ -83,6 +84,7 @@ const content = {
         name: 'Technical',
         skills: [
           { name: 'Working with AI', level: 'Advanced', percent: 78 },
+          { name: 'Data warehouse (DWH)', level: 'Upper Intermediate', percent: 65 },
           { name: 'SQL', level: 'Upper Intermediate', percent: 65 },
           { name: 'Xray', level: 'Intermediate', percent: 50 },
           { name: 'Cypress', level: 'Beginner', percent: 25 },
