@@ -26,6 +26,7 @@ const content = {
     educationTitle: 'Vzdelanie',
     experienceTitle: 'Skúsenosti',
     experiences: [
+      { date: '11/2026 - súčasnosť', place: 'CEOS Data', title: 'Gen AI Analyst', text: 'Analyzujem biznis požiadavky s podporou generatívnej AI a premieňam ich na funkčné prototypy, na ktorých si možno riešenie overiť. Následne s pomocou AI podporujem aj jeho implementáciu, takže som pri nápade od zadania až po realizáciu.' },
       { date: '02/2023 - 07/2026', place: 'TechFides', title: 'Funkčný analytik', text: 'Analýza a návrh nových modulov informačného systému, vrátane modelovania procesov, definovania používateľských scenárov a validácie požiadaviek s klientom. Súčasťou práce bola aj tvorba UML diagramov a prototypov s využitím AI, ako aj priama komunikácia s klientom počas celého životného cyklu projektu.' },
       { date: '08/2023 - 12/2023', place: 'TechFides', title: 'QA Tester', text: 'Hlavnou náplňou práce bolo manuálne testovanie, testovanie API, reportovanie nájdených chýb a spisovanie testovacích scenárov.' },
     ],
@@ -58,6 +59,7 @@ const content = {
     educationTitle: 'Education',
     experienceTitle: 'Experience',
     experiences: [
+      { date: '11/2026 - present', place: 'CEOS Data', title: 'Gen AI Analyst', text: 'I analyze business requirements with the support of generative AI and turn them into working prototypes for validating solutions. I also use AI to support implementation, staying involved from the initial request through to delivery.' },
       { date: '02/2023 - 07/2026', place: 'TechFides', title: 'Functional Analyst', text: 'Analysis and design of new information system modules, including process modeling, defining user scenarios, and validating requirements with the client. The role also included creating UML diagrams and prototypes using AI, as well as direct communication with the client throughout the project lifecycle.' },
       { date: '08/2023 - 12/2023', place: 'TechFides', title: 'QA Tester', text: 'The main focus of the role was manual testing, API testing, reporting found defects, and writing test scenarios.' },
     ],
