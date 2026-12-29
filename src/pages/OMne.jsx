@@ -6,7 +6,7 @@ const content = {
   sk: {
     eyebrow: 'O mne',
     title: 'Analytik s chuťou rozvíjať sa.',
-    bioLead: 'Mám 3,5 roka skúseností s biznis a funkčnou analýzou, ktoré dopĺňa certifikácia ECBA.',
+    bioLead: 'Mám 4 roky skúseností s biznis a funkčnou analýzou, ktoré dopĺňa certifikácia ECBA.',
     bioParagraph2: `K práci pristupujem systematicky, snažím sa, aby boli požiadavky zrozumiteľné predtým, než sa dostanú do vývoja.
       Najlepšie sa mi darí v tímoch, kde môžem byť pri celom cykle od zberu požiadaviek až po overenie výsledku,
       keďže vďaka skúsenostiam s QA viem posúdiť riešenie z oboch strán, ako analytik aj ako tester. Najviac ma bavia projekty,
@@ -39,7 +39,7 @@ const content = {
   en: {
     eyebrow: 'About',
     title: 'An analyst eager to keep growing.',
-    bioLead: 'I have 3.5 years of experience in business and functional analysis, backed by ECBA certification.',
+    bioLead: 'I have 4 years of experience in business and functional analysis, backed by ECBA certification.',
     bioParagraph2: `I take a systematic approach to my work, making sure requirements are clear before they reach development.
       I do my best work in teams where I can be involved across the whole cycle, from gathering requirements to verifying the outcome,
       since my QA background lets me assess a solution from both sides, as an analyst and as a tester. I enjoy projects most
